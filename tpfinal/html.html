@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP Final – Redes y Comunicaciones</title>
+  <meta name="description" content="Trabajo práctico final: redes Ethernet, antenas de largo alcance y repetidores de señal. Estructura, diseño y componentes principales." />
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <div class="brand">
+        <span class="brand__logo" aria-hidden>📶</span>
+        <span class="brand__text">TP Final Redes</span>
+      </div>
+      <input id="nav-toggle" type="checkbox" class="nav__toggle" aria-label="Abrir menú" />
+      <label for="nav-toggle" class="nav__btn" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </label>
+      <nav id="nav" class="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a href="#intro">Inicio</a></li>
+          <li><a href="#antenas">Antenas</a></li>
+          <li><a href="#ethernet">Ethernet</a></li>
+          <li><a href="#repetidores">Repetidores</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto" class="btn btn--sm">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / INTRO -->
+  <main id="contenido">
+    <section id="intro" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1>Redes y Comunicaciones<br /><span class="accent">Antenas • Ethernet • Repetidores</span></h1>
+          <p class="lead">Landing del <strong>TP Final</strong> con estructura, diseño responsive y componentes principales. Basado en los TPs 3–12.</p>
+          <div class="hero__cta">
+            <a href="#ethernet" class="btn">Ver esquema de red</a>
+            <a href="#repos" class="btn btn--ghost">Repositorio</a>
+          </div>
+        </div>
+        <figure class="hero__media" aria-label="Diagrama simplificado de una red Ethernet">
+          <svg viewBox="0 0 640 420" role="img" aria-labelledby="svgTitle svgDesc" class="diagram">
+            <title id="svgTitle">Diagrama de red en estrella</title>
+            <desc id="svgDesc">Router conectado a switch y tres computadoras mediante enlaces Ethernet</desc>
+            <defs>
+              <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="10" flood-opacity="0.15"/>
+              </filter>
+            </defs>
+            <rect x="260" y="20" width="120" height="60" rx="12" class="svg--card" filter="url(#shadow)"/>
+            <text x="320" y="55" text-anchor="middle" class="svg--label">Internet</text>
+
+            <line x1="320" y1="80" x2="320" y2="130" class="svg--link"/>
+            <rect x="250" y="130" width="140" height="60" rx="12" class="svg--card" filter="url(#shadow)"/>
+            <text x="320" y="165" text-anchor="middle" class="svg--label">Router</text>
+
+            <line x1="320" y1="190" x2="320" y2="240" class="svg--link"/>
+            <rect x="220" y="240" width="200" height="60" rx="12" class="svg--card" filter="url(#shadow)"/>
+            <text x="320" y="275" text-anchor="middle" class="svg--label">Switch</text>
+
+            <line x1="250" y1="300" x2="150" y2="360" class="svg--link"/>
+            <line x1="320" y1="300" x2="320" y2="360" class="svg--link"/>
+            <line x1="390" y1="300" x2="490" y2="360" class="svg--link"/>
+
+            <rect x="110" y="360" width="80" height="40" rx="8" class="svg--pc"/>
+            <rect x="280" y="360" width="80" height="40" rx="8" class="svg--pc"/>
+            <rect x="450" y="360" width="80" height="40" rx="8" class="svg--pc"/>
+
+            <text x="150" y="355" text-anchor="middle" class="svg--label sm">PC 1</text>
+            <text x="320" y="355" text-anchor="middle" class="svg--label sm">PC 2</text>
+            <text x="490" y="355" text-anchor="middle" class="svg--label sm">PC 3</text>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECCION ANTENAS -->
+    <section id="antenas" class="section">
+      <div class="container">
+        <header class="section__head">
+          <h2>Antenas de <span class="accent">largo alcance</span></h2>
+          <p>Definiciones rápidas: omnidireccional, direccional (Yagi, parabólica, panel/sectorial), ganancia (dBi), polarización y aplicaciones.</p>
+        </header>
+        <div class="grid cards">
+          <article class="card">
+            <h3>Omnidireccional</h3>
+            <p>Cobertura 360° en el plano horizontal. Útil para cubrir áreas cercanas.</p>
+          </article>
+          <article class="card">
+            <h3>Direccional</h3>
+            <p>Concentra energía en una dirección. Mayor alcance: Yagi, parabólica, panel.</p>
+          </article>
+          <article class="card">
+            <h3>Aplicaciones</h3>
+            <p>Enlaces entre edificios, zonas rurales, WISPs, IoT y redes comunitarias.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCION ETHERNET -->
+    <section id="ethernet" class="section section--alt">
+      <div class="container">
+        <header class="section__head">
+          <h2>Red <span class="accent">Ethernet</span></h2>
+          <p>Topología estrella con switch central, cableado UTP (Cat5e/Cat6) y conectores RJ‑45. Protocolos IEEE 802.3 sobre TCP/IP.</p>
+        </header>
+        <div class="grid features">
+          <div class="feature">
+            <div class="feature__icon" aria-hidden>🔌</div>
+            <div class="feature__body">
+              <h3>Medio físico</h3>
+              <p>UTP Cat6 (hasta 100 m por tramo). Alternativa: fibra óptica para largas distancias.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon" aria-hidden>🧭</div>
+            <div class="feature__body">
+              <h3>Topología</h3>
+              <p>Estrella: todos los equipos al switch. Menos colisiones, mayor rendimiento.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon" aria-hidden>⚙️</div>
+            <div class="feature__body">
+              <h3>Configuración</h3>
+              <p>Direcciones IP, máscara, gateway y DNS. DHCP recomendado en el router.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCION REPETIDORES -->
+    <section id="repetidores" class="section">
+      <div class="container">
+        <header class="section__head">
+          <h2>Repetidores de <span class="accent">señal</span></h2>
+          <p>Reciben una señal débil, la amplifican/regeneran y la retransmiten para extender cobertura.</p>
+        </header>
+        <div class="grid cards">
+          <article class="card">
+            <h3>Wi‑Fi</h3>
+            <p>Extensores domésticos o empresariales. Cuidado con la ubicación para evitar pérdidas.</p>
+          </article>
+          <article class="card">
+            <h3>Celular / Radio</h3>
+            <p>Boosters y digipeaters: cumplir normativa local de potencia y bandas permitidas.</p>
+          </article>
+          <article class="card">
+            <h3>Buenas prácticas</h3>
+            <p>Buena línea de vista, antenas adecuadas, PoE en exteriores, protección climática (IP).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA / EVIDENCIAS -->
+    <section id="galeria" class="section section--alt">
+      <div class="container">
+        <header class="section__head">
+          <h2>Galería</h2>
+          <p>Imágenes ilustrativas (reemplazar por propias capturas/diagramas del TP).</p>
+        </header>
+        <div class="grid gallery">
+          <figure class="gallery__item"><img loading="lazy" src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?q=80&w=800" alt="Torre de comunicaciones"/></figure>
+          <figure class="gallery__item"><img loading="lazy" src="https://tecnobrain.ar/wp-content/uploads/2024/08/switch-1024x683.jpg" alt="Switch y cableado"/></figure>
+          <figure class="gallery__item"><img loading="lazy" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=800" alt="Router y cables Ethernet"/></figure>
+          <figure class="gallery__item"><img loading="lazy" src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=800" alt="Cables UTP categoría 6"/></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPOSITORIO / LINKS -->
+    <section id="repos" class="section">
+      <div class="container">
+        <header class="section__head">
+          <h2>Repositorio y enlaces</h2>
+          <p>Agregá tu enlace para revisión de código y bibliografía usada en el TP.</p>
+        </header>
+        <div class="links">
+          <a class="link" href="#" target="_blank" rel="noreferrer noopener">🔗 Repositorio (GitHub / GitLab)</a>
+          <a class="link" href="https://es.wikipedia.org/wiki/Ethernet" target="_blank" rel="noreferrer noopener">📚 Wikipedia – Ethernet</a>
+          <a class="link" href="https://www.tp-link.com/es/business-networking/pharos-cpe/cpe710/" target="_blank" rel="noreferrer noopener">📄 TP‑Link CPE710 – Ficha técnica</a>
+          <a class="link" href="https://www.amazon.es/CPE710-acceso-inal%C3%A1mbrico-Energ%C3%ADa-Ethernet/dp/B08D71HC9L" target="_blank" rel="noreferrer noopener">🛒 Amazon – CPE710</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <p>© <span id="year"></span> TP Final – Redes. Hecho con ♥ por <strong> la merchoneta </strong>.</p>
+      <nav aria-label="Secundario">
+        <a href="#intro">Inicio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
